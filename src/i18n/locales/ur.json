@@ -1,0 +1,109 @@
+{
+  "app": {
+    "name": "جنت کی طرف",
+    "tagline": "نماز، جماعت اور عبادت کا ساتھی"
+  },
+  "tabs": {
+    "home": "ہوم",
+    "congregation": "جماعت",
+    "prayer": "نماز",
+    "worship": "عبادت",
+    "more": "مزید"
+  },
+  "onboarding": {
+    "welcome": "جنت کی طرف میں خوش آمدید",
+    "subtitle": "اب مقامی مسجد کی جماعت کبھی نہ چھوٹے۔",
+    "locationTitle": "درست مقام",
+    "locationBody": "ہم GPS سے آپ کے مقام کے لیے درست نماز اور جماعت کا وقت حساب کرتے ہیں۔",
+    "congregationTitle": "جماعت الرٹ",
+    "congregationBody": "اقامت سے پہلے بروقت الرٹ پائیں تاکہ مسجد وقت پر پہنچ سکیں۔",
+    "notificationsTitle": "اطلاعات فعال کریں",
+    "notificationsBody": "جماعت الرٹ کے لیے اطلاعات ضروری ہیں۔ ہر نماز الگ سیٹ کر سکتے ہیں۔",
+    "getStarted": "شروع کریں",
+    "enableLocation": "مقام کی اجازت دیں",
+    "enableNotifications": "الرٹ فعال کریں",
+    "skip": "آگے بڑھیں"
+  },
+  "home": {
+    "nextCongregation": "اگلی جماعت",
+    "congregationIn": "جماعت {{minutes}} منٹ میں",
+    "congregationNow": "جماعت کا وقت — مسجد جائیں",
+    "getReady": "تیار ہو جائیں — اقامت قریب",
+    "nextPrayer": "اگلی نماز",
+    "todaySchedule": "آج کا شیڈول",
+    "hijriDate": "ہجری",
+    "location": "مقام",
+    "refresh": "ریفریش",
+    "loading": "آپ کا مقام معلوم ہو رہا ہے…",
+    "locationError": "مقام دستیاب نہیں۔ GPS فعال کریں۔",
+    "openSettings": "جماعت سیٹنگز"
+  },
+  "congregation": {
+    "title": "جماعت الرٹ",
+    "subtitle": "مقامی جماعت سے پہلے کب مطلع کریں، سیٹ کریں",
+    "hero": "اسی لیے جنت کی طرف — قابل اعتماد، درست جماعت یاددہانیاں۔",
+    "enabled": "الرٹ آن",
+    "disabled": "الرٹ آف",
+    "offsetLabel": "اذان کے بعد اقامت",
+    "offsetMinutes": "اذان کے {{minutes}} منٹ بعد",
+    "fixedTime": "مقررہ اقامت کا وقت",
+    "fixedTimeHint": "اذان سے آفسیٹ کے لیے خالی چھوڑیں",
+    "advanceWarning": "پہلے یاد دلائیں",
+    "advanceWarningMinutes": "جماعت سے {{minutes}} منٹ پہلے",
+    "scheduledAlerts": "آج {{count}} الرٹ شیڈول",
+    "resetDefaults": "ڈیفالٹ پر واپس",
+    "fridayNote": "جمعہ کو اپنی مسجد کے جمعہ وقت کے لیے ظہر سیٹ کریں۔",
+    "prayers": {
+      "fajr": "فجر",
+      "dhuhr": "ظہر / جمعہ",
+      "asr": "عصر",
+      "maghrib": "مغرب",
+      "isha": "عشاء"
+    }
+  },
+  "prayer": {
+    "title": "نماز کے اوقات",
+    "adhan": "اذان",
+    "iqamah": "اقامت",
+    "method": "حساب: ام القرى",
+    "madhab": "مذہب: معیاری (شافعی)"
+  },
+  "worship": {
+    "title": "عبادت",
+    "quran": "قرآن",
+    "quranDesc": "ترجمے سمیت مکمل قرآن",
+    "tafsir": "تفسیر",
+    "tafsirDesc": "ابن کثیر (انگریزی)، ابو بکر زکریا (بنگالی)",
+    "hisnul": "حصن المسلم",
+    "hisnulDesc": "مسلمان کا قلعہ — مکمل متن",
+    "qibla": "قبلہ کمپاس",
+    "qiblaDesc": "نماز کی سمت تلاش کریں",
+    "comingSoon": "جلد آ رہا ہے",
+    "specialReminders": "خصوصی عبادت یاددہانیاں",
+    "specialRemindersDesc": "تراویح، سفید دن، لیلۃ القدر"
+  },
+  "more": {
+    "title": "مزید",
+    "language": "زبان",
+    "hijriAdjustment": "ہجری تاریخ ایڈجسٹمنٹ",
+    "hijriDays": "{{days}} دن",
+    "notifications": "اطلاعات",
+    "about": "جنت کی طرف کے بارے میں",
+    "fatwa": "روزانہ فتویٰ",
+    "fatwaComingSoon": "جلد — منتخب علما کی رہنمائی"
+  },
+  "qibla": {
+    "title": "قبلہ",
+    "bearing": "شمال سے {{degrees}}°",
+    "calibrate": "کمپاس کیلیبریٹ کرنے کے لیے فون 8 کی شکل میں گھمائیں",
+    "lowAccuracy": "کمپاس درستگی کم",
+    "noLocation": "قبلہ سمت کے لیے مقام فعال کریں"
+  },
+  "common": {
+    "save": "محفوظ",
+    "cancel": "منسوخ",
+    "min": "منٹ",
+    "enabled": "آن",
+    "disabled": "آف"
+  }
+}

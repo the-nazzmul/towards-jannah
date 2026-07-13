@@ -1,0 +1,109 @@
+{
+  "app": {
+    "name": "Towards Jannah",
+    "tagline": "Your companion for prayer, congregation, and worship"
+  },
+  "tabs": {
+    "home": "Home",
+    "congregation": "Congregation",
+    "prayer": "Prayer",
+    "worship": "Worship",
+    "more": "More"
+  },
+  "onboarding": {
+    "welcome": "Welcome to Towards Jannah",
+    "subtitle": "Never miss congregation at your local masjid again.",
+    "locationTitle": "Precise location",
+    "locationBody": "We use GPS to calculate exact prayer and congregation times for where you are — not a nearby city.",
+    "congregationTitle": "Congregation alerts",
+    "congregationBody": "Get time-sensitive alerts before jama'ah so you can arrive on time, every prayer.",
+    "notificationsTitle": "Enable notifications",
+    "notificationsBody": "Congregation alerts require notifications. You can customize each prayer's timing.",
+    "getStarted": "Get Started",
+    "enableLocation": "Allow Location",
+    "enableNotifications": "Enable Alerts",
+    "skip": "Continue"
+  },
+  "home": {
+    "nextCongregation": "Next Congregation",
+    "congregationIn": "Congregation in {{minutes}} min",
+    "congregationNow": "Congregation time — head to the masjid",
+    "getReady": "Get ready — jama'ah soon",
+    "nextPrayer": "Next Prayer",
+    "todaySchedule": "Today's Schedule",
+    "hijriDate": "Hijri",
+    "location": "Location",
+    "refresh": "Refresh",
+    "loading": "Getting your location…",
+    "locationError": "Location unavailable. Enable GPS to see prayer times.",
+    "openSettings": "Congregation Settings"
+  },
+  "congregation": {
+    "title": "Congregation Alerts",
+    "subtitle": "Configure when to alert you before local jama'ah",
+    "hero": "This is why Towards Jannah exists — reliable, pinpoint congregation reminders.",
+    "enabled": "Alerts on",
+    "disabled": "Alerts off",
+    "offsetLabel": "Iqamah after adhan",
+    "offsetMinutes": "{{minutes}} min after adhan",
+    "fixedTime": "Fixed iqamah time",
+    "fixedTimeHint": "Leave empty to use offset from adhan",
+    "advanceWarning": "Remind me before",
+    "advanceWarningMinutes": "{{minutes}} min before jama'ah",
+    "scheduledAlerts": "{{count}} alerts scheduled today",
+    "resetDefaults": "Reset to defaults",
+    "fridayNote": "On Fridays, configure Dhuhr for Jumu'ah times at your masjid.",
+    "prayers": {
+      "fajr": "Fajr",
+      "dhuhr": "Dhuhr / Jumu'ah",
+      "asr": "Asr",
+      "maghrib": "Maghrib",
+      "isha": "Isha"
+    }
+  },
+  "prayer": {
+    "title": "Prayer Times",
+    "adhan": "Adhan",
+    "iqamah": "Iqamah",
+    "method": "Calculation: Umm al-Qura",
+    "madhab": "Madhab: Standard (Shafi)"
+  },
+  "worship": {
+    "title": "Worship",
+    "quran": "Quran",
+    "quranDesc": "Full Quran with translation",
+    "tafsir": "Tafsir",
+    "tafsirDesc": "Ibn Kathir (EN), Abu Bakr Zakaria (BN)",
+    "hisnul": "Hisnul Muslim",
+    "hisnulDesc": "Fortress of the Muslim — full text",
+    "qibla": "Qibla Compass",
+    "qiblaDesc": "Find the direction of prayer",
+    "comingSoon": "Coming in next update",
+    "specialReminders": "Special Worship Reminders",
+    "specialRemindersDesc": "Taraweeh, white days, Laylat al-Qadr"
+  },
+  "more": {
+    "title": "More",
+    "language": "Language",
+    "hijriAdjustment": "Hijri date adjustment",
+    "hijriDays": "{{days}} days",
+    "notifications": "Notifications",
+    "about": "About Towards Jannah",
+    "fatwa": "Daily Fatwa",
+    "fatwaComingSoon": "Coming soon — curated scholarly guidance"
+  },
+  "qibla": {
+    "title": "Qibla",
+    "bearing": "{{degrees}}° from North",
+    "calibrate": "Move your phone in a figure-8 to calibrate the compass",
+    "lowAccuracy": "Low compass accuracy",
+    "noLocation": "Enable location to find qibla direction"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "min": "min",
+    "enabled": "On",
+    "disabled": "Off"
+  }
+}

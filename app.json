@@ -1,0 +1,72 @@
+{
+  "expo": {
+    "name": "Towards Jannah",
+    "slug": "towards-jannah",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "towardsjannah",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0D5C63"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.towardsjannah.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Towards Jannah uses your location to calculate accurate prayer times, qibla direction, and congregation alerts for your area.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Towards Jannah uses your location to deliver timely congregation and prayer alerts even when the app is in the background.",
+        "UIBackgroundModes": ["location", "fetch", "remote-notification"]
+      }
+    },
+    "android": {
+      "package": "com.towardsjannah.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0D5C63",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "RECEIVE_BOOT_COMPLETED",
+        "VIBRATE",
+        "SCHEDULE_EXACT_ALARM",
+        "USE_EXACT_ALARM",
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-localization",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow Towards Jannah to use your location for accurate prayer and congregation times."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#0D5C63",
+          "sounds": [],
+          "enableBackgroundRemoteNotifications": false
+        }
+      ],
+      "expo-sqlite",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
