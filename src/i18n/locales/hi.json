@@ -1,0 +1,109 @@
+{
+  "app": {
+    "name": "जन्नत की ओर",
+    "tagline": "नमाज़, जमाअत और इबादत का साथी"
+  },
+  "tabs": {
+    "home": "होम",
+    "congregation": "जमाअत",
+    "prayer": "नमाज़",
+    "worship": "इबादत",
+    "more": "और"
+  },
+  "onboarding": {
+    "welcome": "जन्नत की ओर में आपका स्वागत है",
+    "subtitle": "अब स्थानीय मस्जिद की जमाअत कभी न चूकें।",
+    "locationTitle": "सटीक स्थान",
+    "locationBody": "हम GPS से आपके स्थान के लिए सटीक नमाज़ और जमाअत का समय गणना करते हैं।",
+    "congregationTitle": "जमाअत अलर्ट",
+    "congregationBody": "इकामत से पहले समय पर अलर्ट पाएं ताकि मस्जिद समय पर पहुंच सकें।",
+    "notificationsTitle": "सूचनाएं सक्षम करें",
+    "notificationsBody": "जमाअत अलर्ट के लिए सूचनाएं आवश्यक हैं। हर नमाज़ अलग सेट कर सकते हैं।",
+    "getStarted": "शुरू करें",
+    "enableLocation": "स्थान की अनुमति दें",
+    "enableNotifications": "अलर्ट सक्षम करें",
+    "skip": "आगे बढ़ें"
+  },
+  "home": {
+    "nextCongregation": "अगली जमाअत",
+    "congregationIn": "जमाअत {{minutes}} मिनट में",
+    "congregationNow": "जमाअत का समय — मस्जिद जाएं",
+    "getReady": "तैयार हों — इकामत जल्द",
+    "nextPrayer": "अगली नमाज़",
+    "todaySchedule": "आज का कार्यक्रम",
+    "hijriDate": "हिजरी",
+    "location": "स्थान",
+    "refresh": "रीफ्रेश",
+    "loading": "आपका स्थान प्राप्त हो रहा है…",
+    "locationError": "स्थान उपलब्ध नहीं। GPS सक्षम करें।",
+    "openSettings": "जमाअत सेटिंग्स"
+  },
+  "congregation": {
+    "title": "जमाअत अलर्ट",
+    "subtitle": "स्थानीय जमाअत से पहले कब सूचित करें, सेट करें",
+    "hero": "इसीलिए जन्नत की ओर — विश्वसनीय, सटीक जमाअत अनुस्मारक।",
+    "enabled": "अलर्ट चालू",
+    "disabled": "अलर्ट बंद",
+    "offsetLabel": "अज़ान के बाद इकामत",
+    "offsetMinutes": "अज़ान के {{minutes}} मिनट बाद",
+    "fixedTime": "निश्चित इकामत समय",
+    "fixedTimeHint": "अज़ान से ऑफसेट के लिए खाली छोड़ें",
+    "advanceWarning": "पहले याद दिलाएं",
+    "advanceWarningMinutes": "जमाअत से {{minutes}} मिनट पहले",
+    "scheduledAlerts": "आज {{count}} अलर्ट निर्धारित",
+    "resetDefaults": "डिफ़ॉल्ट पर रीसेट",
+    "fridayNote": "शुक्रवार को अपनी मस्जिद के जुमा समय के लिए ज़ुहर सेट करें।",
+    "prayers": {
+      "fajr": "फज्र",
+      "dhuhr": "ज़ुहर / जुमा",
+      "asr": "अस्र",
+      "maghrib": "मग़रिब",
+      "isha": "इशा"
+    }
+  },
+  "prayer": {
+    "title": "नमाज़ का समय",
+    "adhan": "अज़ान",
+    "iqamah": "इकामत",
+    "method": "गणना: उम्म अल-क़ुरा",
+    "madhab": "मज़हब: मानक (शाफ़ी)"
+  },
+  "worship": {
+    "title": "इबादत",
+    "quran": "क़ुरआन",
+    "quranDesc": "अनुवाद सहित पूरा क़ुरआन",
+    "tafsir": "तफ़सीर",
+    "tafsirDesc": "इब्न कसीर (अंग्रेज़ी), अबू बकर ज़करिया (बंगाली)",
+    "hisnul": "हिस्नुल मुस्लिम",
+    "hisnulDesc": "मुसलमान का किला — पूर्ण पाठ",
+    "qibla": "क़िबला कम्पास",
+    "qiblaDesc": "नमाज़ की दिशा खोजें",
+    "comingSoon": "जल्द आ रहा है",
+    "specialReminders": "विशेष इबादत अनुस्मारक",
+    "specialRemindersDesc": "तरावीह, सफेद दिन, लैलतुल क़द्र"
+  },
+  "more": {
+    "title": "और",
+    "language": "भाषा",
+    "hijriAdjustment": "हिजरी तारीख समायोजन",
+    "hijriDays": "{{days}} दिन",
+    "notifications": "सूचनाएं",
+    "about": "जन्नत की ओर के बारे में",
+    "fatwa": "दैनिक फ़तवा",
+    "fatwaComingSoon": "जल्द — चयनित विद्वान मार्गदर्शन"
+  },
+  "qibla": {
+    "title": "क़िबला",
+    "bearing": "उत्तर से {{degrees}}°",
+    "calibrate": "कम्पास कैलिब्रेट करने के लिए फोन को 8 आकार में घुमाएं",
+    "lowAccuracy": "कम्पास सटीकता कम",
+    "noLocation": "क़िबला दिशा के लिए स्थान सक्षम करें"
+  },
+  "common": {
+    "save": "सहेजें",
+    "cancel": "रद्द",
+    "min": "मिनट",
+    "enabled": "चालू",
+    "disabled": "बंद"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "app": {
+    "name": "نحو الجنة",
+    "tagline": "رفيقك للصلاة والجماعة والعبادة"
+  },
+  "tabs": {
+    "home": "الرئيسية",
+    "congregation": "الجماعة",
+    "prayer": "الصلاة",
+    "worship": "العبادة",
+    "more": "المزيد"
+  },
+  "onboarding": {
+    "welcome": "مرحباً بك في نحو الجنة",
+    "subtitle": "لن تفوت جماعة المسجد المحلي مرة أخرى.",
+    "locationTitle": "موقع دقيق",
+    "locationBody": "نستخدم GPS لحساب أوقات الصلاة والجماعة بدقة لموقعك.",
+    "congregationTitle": "تنبيهات الجماعة",
+    "congregationBody": "تنبيهات قبل الإقامة لتصل إلى المسجد في الوقت.",
+    "notificationsTitle": "تفعيل الإشعارات",
+    "notificationsBody": "تنبيهات الجماعة تتطلب الإشعارات. يمكنك تخصيص كل صلاة.",
+    "getStarted": "ابدأ",
+    "enableLocation": "السماح بالموقع",
+    "enableNotifications": "تفعيل التنبيهات",
+    "skip": "متابعة"
+  },
+  "home": {
+    "nextCongregation": "الجماعة القادمة",
+    "congregationIn": "الجماعة بعد {{minutes}} د",
+    "congregationNow": "وقت الجماعة — توجه إلى المسجد",
+    "getReady": "استعد — الإقامة قريباً",
+    "nextPrayer": "الصلاة القادمة",
+    "todaySchedule": "جدول اليوم",
+    "hijriDate": "هجري",
+    "location": "الموقع",
+    "refresh": "تحديث",
+    "loading": "جاري تحديد موقعك…",
+    "locationError": "الموقع غير متاح. فعّل GPS لعرض أوقات الصلاة.",
+    "openSettings": "إعدادات الجماعة"
+  },
+  "congregation": {
+    "title": "تنبيهات الجماعة",
+    "subtitle": "اضبط متى يُنبّهك قبل الجماعة المحلية",
+    "hero": "لهذا أنشأنا نحو الجنة — تذكيرات جماعة دقيقة وموثوقة.",
+    "enabled": "التنبيهات مفعّلة",
+    "disabled": "التنبيهات متوقفة",
+    "offsetLabel": "الإقامة بعد الأذان",
+    "offsetMinutes": "{{minutes}} د بعد الأذان",
+    "fixedTime": "وقت إقامة ثابت",
+    "fixedTimeHint": "اتركه فارغاً لاستخدام الفرق من الأذان",
+    "advanceWarning": "ذكّرني قبل",
+    "advanceWarningMinutes": "{{minutes}} د قبل الجماعة",
+    "scheduledAlerts": "{{count}} تنبيهات مجدولة اليوم",
+    "resetDefaults": "إعادة الإعدادات الافتراضية",
+    "fridayNote": "يوم الجمعة، اضبط الظهر لوقت الجمعة في مسجدك.",
+    "prayers": {
+      "fajr": "الفجر",
+      "dhuhr": "الظهر / الجمعة",
+      "asr": "العصر",
+      "maghrib": "المغرب",
+      "isha": "العشاء"
+    }
+  },
+  "prayer": {
+    "title": "أوقات الصلاة",
+    "adhan": "الأذان",
+    "iqamah": "الإقامة",
+    "method": "الحساب: أم القرى",
+    "madhab": "المذهب: الشافعي"
+  },
+  "worship": {
+    "title": "العبادة",
+    "quran": "القرآن",
+    "quranDesc": "القرآن الكريم مع الترجمة",
+    "tafsir": "التفسير",
+    "tafsirDesc": "ابن كثير، أبو بكر زكريا",
+    "hisnul": "حصن المسلم",
+    "hisnulDesc": "حصن المسلم — النص الكامل",
+    "qibla": "بوصلة القبلة",
+    "qiblaDesc": "اتجاه القبلة",
+    "comingSoon": "قريباً",
+    "specialReminders": "تذكيرات العبادات الخاصة",
+    "specialRemindersDesc": "التراويح، الأيام البيض، ليلة القدر"
+  },
+  "more": {
+    "title": "المزيد",
+    "language": "اللغة",
+    "hijriAdjustment": "تعديل التاريخ الهجري",
+    "hijriDays": "{{days}} أيام",
+    "notifications": "الإشعارات",
+    "about": "عن نحو الجنة",
+    "fatwa": "فتوى اليوم",
+    "fatwaComingSoon": "قريباً — إرشادات علمية موثوقة"
+  },
+  "qibla": {
+    "title": "القبلة",
+    "bearing": "{{degrees}}° من الشمال",
+    "calibrate": "حرّك هاتفك بشكل الرقم 8 لمعايرة البوصلة",
+    "lowAccuracy": "دقة بوصلة منخفضة",
+    "noLocation": "فعّل الموقع لمعرفة اتجاه القبلة"
+  },
+  "common": {
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "min": "د",
+    "enabled": "تشغيل",
+    "disabled": "إيقاف"
+  }
+}
